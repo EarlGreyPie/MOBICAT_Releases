@@ -5,7 +5,7 @@ for: "모두"
 order: 13
 chapter: 12
 type: how-to
-version: 1.2.0
+version: 2.0.0
 ---
 
 # 12. 연주회 불러오기

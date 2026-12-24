@@ -4,7 +4,7 @@ lead: "64비트 Windows 10(2004 이상), 11과 마비노기 모바일 PC 클라�
 for: "모두"
 order: 23
 type: reference
-version: 1.2.0
+version: 2.0.0
 ---
 
 # 지원 환경

@@ -4,7 +4,7 @@ lead: "게임 CLI에 없는 기능은 모비캣에서도 쓸 수 없습니다. �
 for: "모두"
 order: 24
 type: reference
-version: 1.2.0
+version: 2.0.0
 ---
 
 # 알려진 제한

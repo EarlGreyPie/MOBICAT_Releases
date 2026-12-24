@@ -5,7 +5,7 @@ for: "혼자 연주하는 사람"
 order: 6
 chapter: 6
 type: how-to
-version: 1.2.0
+version: 2.0.0
 ---
 
 # 6. 혼자 연주 — 음악 탭

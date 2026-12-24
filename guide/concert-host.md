@@ -5,7 +5,7 @@ for: "주최자"
 order: 12
 chapter: 11
 type: how-to
-version: 1.2.0
+version: 2.0.0
 ---
 
 # 11. 연주회 운영

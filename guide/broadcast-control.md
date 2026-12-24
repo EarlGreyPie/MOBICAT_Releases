@@ -5,7 +5,7 @@ for: "주최자 · 송출 담당"
 order: 18
 chapter: 17
 type: how-to
-version: 1.2.0
+version: 2.0.0
 ---
 
 # 17. 방송 관리창 · 원격 제어

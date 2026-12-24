@@ -5,7 +5,7 @@ for: "코더 · 세션"
 order: 15
 chapter: 14
 type: how-to
-version: 1.2.0
+version: 2.0.0
 ---
 
 # 14. 내 제출

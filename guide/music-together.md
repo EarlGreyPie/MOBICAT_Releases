@@ -5,7 +5,7 @@ for: "세션 · 코더"
 order: 7
 chapter: 7
 type: how-to
-version: 1.2.0
+version: 2.0.0
 ---
 
 # 7. 합주 · 세션

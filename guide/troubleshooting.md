@@ -5,7 +5,7 @@ for: "모두"
 order: 22
 chapter: 21
 type: reference
-version: 1.2.0
+version: 2.0.0
 ---
 
 # 21. 문제 해결 · 신고

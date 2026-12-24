@@ -5,7 +5,7 @@ for: "모두"
 order: 21
 chapter: 20
 type: reference
-version: 1.2.0
+version: 2.0.0
 ---
 
 # 20. 자주 묻는 질문

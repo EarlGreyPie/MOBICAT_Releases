@@ -5,7 +5,7 @@ for: "주최자 · 코더"
 order: 14
 chapter: 13
 type: how-to
-version: 1.2.0
+version: 2.0.0
 ---
 
 # 13. 곡과 명단 보관함

@@ -4,7 +4,7 @@ lead: "주최자가 며칠 전, 리허설, 당일, 끝난 뒤에 할 일을 순�
 for: "주최자"
 order: 11
 type: how-to
-version: 1.2.0
+version: 2.0.0
 ---
 
 # 연주회 한 장 순서 — 주최자

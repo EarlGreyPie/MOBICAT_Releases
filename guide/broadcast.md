@@ -5,7 +5,7 @@ for: "주최자 · 송출 담당"
 order: 16
 chapter: 15
 type: how-to
-version: 1.2.0
+version: 2.0.0
 ---
 
 # 15. 연주회 진행 · 방송

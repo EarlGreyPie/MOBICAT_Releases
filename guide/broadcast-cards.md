@@ -5,7 +5,7 @@ for: "주최자 · 송출 담당"
 order: 17
 chapter: 16
 type: reference
-version: 1.2.0
+version: 2.0.0
 ---
 
 # 16. 방송 카드 · 곡 목록 카드

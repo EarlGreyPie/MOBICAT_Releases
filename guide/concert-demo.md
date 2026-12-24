@@ -5,7 +5,7 @@ for: "주최자 · 송출 담당 · 세션"
 order: 19
 chapter: 18
 type: how-to
-version: 1.2.0
+version: 2.0.0
 ---
 
 # 18. 가상 연주회 데모

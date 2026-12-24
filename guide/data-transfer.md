@@ -5,7 +5,7 @@ for: "PC를 바꾸거나 두 PC를 함께 쓰는 사람"
 order: 5
 chapter: 5
 type: how-to
-version: 1.2.0
+version: 2.0.0
 ---
 
 # 5. 다른 PC로 자료 옮기기
