@@ -71,7 +71,7 @@ Setup 설치판은 사용자 폴더(`%LOCALAPPDATA%\MOBICAT.App`)에 깔리고 �
 사용법, 알려진 제한, 문제 해결은 **[모비캣 가이드북](guide/README.md)** 에 있습니다. 앱의 `도움말 > 가이드북`을 누르면 이곳으로 옵니다.
 
 - 처음 쓴다면: [시작하기](guide/getting-started.md)
-- 연주회를 연다면: [연주회 한 장 순서](guide/concert-quick.md)
+- 연주회를 연다면: [연주회 전체 순서](guide/concert-quick.md)
 - 뭔가 안 된다면: [문제 해결](guide/troubleshooting.md)
 - 웹에서 보기: [모비캣 가이드북 웹](https://earlgreypie.pages.dev/mobicat/ko/guide/)
 
