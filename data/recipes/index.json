@@ -1,0 +1,6 @@
+{
+  "format": "MOBICAT-DATA-1",
+  "payload": "{\"schema\":1,\"packs\":[{\"format\":1,\"rev\":1,\"date\":\"2026-12-22\",\"label\":\"시즌 3\",\"minApp\":\"0.9.0\",\"file\":\"recipes-f1-r1.json\",\"size\":329956,\"sha256\":\"3f6200648b18f80f74611ec743d89ed7a7440d967f311e0e9172addaca8df4fc\"}],\"past\":[{\"format\":1,\"rev\":1,\"sha256\":\"3f6200648b18f80f74611ec743d89ed7a7440d967f311e0e9172addaca8df4fc\"}]}",
+  "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJ+9IgH0/2r8Dfh6lES+fnaoP6AQYgqha2T5U1lk4e11yV+lYGQDWqfi/SBabJYrLDb2Y3/+bYeMHrIU9KfLUbQ==",
+  "signature": "PR5Z3Prh/FS9Vc2huWdZprNL3Od5mckQXGLZHOL1tC3GbrNDVWmxLVPqsiJnY1ZY6yem5QuT8CjD9g1RXvePxg=="
+}
