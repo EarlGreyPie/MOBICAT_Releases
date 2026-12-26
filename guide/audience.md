@@ -5,7 +5,7 @@ for: "관객"
 order: 20
 chapter: 19
 type: how-to
-version: 2.0.0
+version: 2.0.3
 ---
 
 # 19. 관객으로 보기

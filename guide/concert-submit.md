@@ -5,7 +5,7 @@ for: "코더 · 연주자"
 order: 15
 chapter: 14
 type: how-to
-version: 2.0.0
+version: 2.0.3
 ---
 
 # 14. 참가 정보와 곡 보내기

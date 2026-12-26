@@ -5,7 +5,7 @@ for: "주최자 · 송출 담당 · 연주자"
 order: 19
 chapter: 18
 type: how-to
-version: 2.0.0
+version: 2.0.3
 ---
 
 # 18. 가상 연주회 데모

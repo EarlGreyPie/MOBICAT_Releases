@@ -5,7 +5,7 @@ for: "처음 쓰는 사람"
 order: 1
 chapter: 1
 type: tutorial
-version: 2.0.0
+version: 2.0.3
 ---
 
 # 1. 시작하기
