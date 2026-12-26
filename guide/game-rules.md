@@ -5,7 +5,7 @@ for: "모두"
 order: 2
 chapter: 2
 type: concept
-version: 2.0.0
+version: 2.0.3
 ---
 
 # 2. 먼저 알아 둘 게임 규칙

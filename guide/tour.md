@@ -5,7 +5,7 @@ for: "모두"
 order: 3
 chapter: 3
 type: reference
-version: 2.0.0
+version: 2.0.3
 ---
 
 # 3. 화면 둘러보기

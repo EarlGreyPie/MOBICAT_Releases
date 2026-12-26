@@ -5,7 +5,7 @@ for: "연주자 · 코더"
 order: 7
 chapter: 7
 type: how-to
-version: 2.0.0
+version: 2.0.3
 ---
 
 # 7. 합주 · 세션
