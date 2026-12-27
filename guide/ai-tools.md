@@ -5,7 +5,7 @@ for: "AI 도구를 쓰는 사람"
 order: 10
 chapter: 10
 type: how-to
-version: 2.0.3
+version: 2.0.4
 ---
 
 # 10. AI 도구 연결
@@ -42,7 +42,7 @@ AI 도구는 게임에 바로 명령을 보낼 수 없습니다. 제작, 채집,
 ### Codex
 
 1. `Codex`를 선택합니다.
-2. 터미널에 붙여 넣고 실행합니다.
+2. 터미널에 붙여넣고 실행합니다.
 
 ```text
 codex mcp add mobicat -- "<경로>"
@@ -53,7 +53,7 @@ codex mcp add mobicat -- "<경로>"
 ### Claude Code
 
 1. `Claude Code`를 선택합니다.
-2. 터미널에 붙여 넣고 실행합니다.
+2. 터미널에 붙여넣고 실행합니다.
 
 ```text
 claude mcp add --transport stdio --scope user mobicat -- "<경로>"
@@ -64,7 +64,7 @@ claude mcp add --transport stdio --scope user mobicat -- "<경로>"
 ### OpenCode
 
 1. `OpenCode`를 선택합니다.
-2. 터미널에 붙여 넣고 실행합니다.
+2. 터미널에 붙여넣고 실행합니다.
 
 ```text
 opencode mcp add mobicat --global -- "<경로>"
