@@ -5,7 +5,7 @@ for: "모두"
 order: 12
 chapter: 11
 type: how-to
-version: 2.0.4
+version: 2.0.5
 ---
 
 # 11. 연주회 만들기와 선택

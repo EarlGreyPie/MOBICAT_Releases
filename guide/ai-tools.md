@@ -5,7 +5,7 @@ for: "AI 도구를 쓰는 사람"
 order: 10
 chapter: 10
 type: how-to
-version: 2.0.4
+version: 2.0.5
 ---
 
 # 10. AI 도구 연결

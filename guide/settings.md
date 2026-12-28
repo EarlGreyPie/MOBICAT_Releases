@@ -5,7 +5,7 @@ for: "모두"
 order: 4
 chapter: 4
 type: reference
-version: 2.0.4
+version: 2.0.5
 ---
 
 # 4. 설정과 단축키
