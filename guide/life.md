@@ -5,7 +5,7 @@ for: "생활 콘텐츠를 하는 사람"
 order: 9
 chapter: 9
 type: how-to
-version: 2.0.4
+version: 2.0.5
 ---
 
 # 9. 생활
